@@ -1,0 +1,6 @@
+{
+  "name": "Token Printer",
+  "description": "Bluetooth thermal token printer app for shops and queues with live receipt preview, reprint history, and ESC/POS printing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

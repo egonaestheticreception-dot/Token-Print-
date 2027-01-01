@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">Token Printer</string>
+
+    <!-- Navigation -->
+    <string name="nav_counter">Counter</string>
+    <string name="nav_history">History</string>
+    <string name="nav_printer">Printer</string>
+
+    <!-- Counter / Main Screen -->
+    <string name="shop_name_label">Dukaan ka naam</string>
+    <string name="shop_name_placeholder">Apni dukaan ka naam likhein</string>
+    <string name="token_label">TOKEN NO</string>
+    <string name="token_prefix">Token: %1$d</string>
+    <string name="next_token_subtitle">Agla Token</string>
+    <string name="max_token_caption">Limit: %1$d tak</string>
+    <string name="customer_name_label">Customer ka naam</string>
+    <string name="customer_name_placeholder">Naam likhein</string>
+    <string name="customer_phone_label">Customer ka number</string>
+    <string name="customer_phone_placeholder">Mobile number likhein</string>
+    <string name="print_token_button">PRINT TOKEN</string>
+    <string name="printing_in_progress">Print ho raha hai...</string>
+    <string name="reprint_last_button">Pichla token dobara print</string>
+    <string name="select_printer_button">Printer select karein</string>
+    <string name="reset_token_button">Token 1 se shuru karein</string>
+    <string name="printer_status_label">Printer: %1$s</string>
+    <string name="printer_not_selected">select nahi hua</string>
+    <string name="change_printer">Badlein</string>
+    <string name="receipt_preview_title">RECEIPT PREVIEW</string>
+    <string name="last_printed_label">Pichla: #%1$d</string>
+    <string name="sample_customer_name">Customer Naam</string>
+    <string name="sample_customer_phone">98XXXXXXXX</string>
+
+    <!-- Dialogs -->
+    <string name="reset_dialog_title">Token Reset</string>
+    <string name="reset_dialog_message">Token wapas 1 par le jayein?</string>
+    <string name="dialog_yes">Haan</string>
+    <string name="dialog_no">Nahi</string>
+    <string name="dialog_cancel">Band karein</string>
+    <string name="printer_dialog_title">Printer select karein</string>
+    <string name="clear_history_title">History saaf karein?</string>
+    <string name="clear_history_message">Saare purane tokens list se hata diye jayenge. Next token number wahi rahega.</string>
+
+    <!-- Messages / Snackbars -->
+    <string name="msg_fill_name_phone">Naam aur number dono likhein</string>
+    <string name="msg_no_last_token">Abhi koi token print nahi hua</string>
+    <string name="msg_bluetooth_off">Bluetooth on karein</string>
+    <string name="msg_no_bluetooth_hardware">Is phone mein Bluetooth available nahi hai</string>
+    <string name="msg_no_paired_printers">Pehle phone ki Bluetooth settings mein printer pair karein</string>
+    <string name="msg_permission_required">Bluetooth permission allow karein</string>
+    <string name="msg_print_success">Token #%1$d print ho gaya</string>
+    <string name="msg_reprint_success">Token #%1$d dobara print ho gaya</string>
+    <string name="msg_test_print_success">Test receipt print ho gaya</string>
+    <string name="msg_print_failed">Print nahi hua. Printer on karein. %1$s</string>
+    <string name="msg_reset_done">Token wapas 1 par set ho gaya</string>
+    <string name="msg_printer_saved">Printer set hua: %1$s</string>
+    <string name="msg_shop_saved">Dukaan ka naam save ho gaya</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Printed Tokens</string>
+    <string name="history_search_hint">Naam, number ya token search karein</string>
+    <string name="history_empty_title">Abhi koi token print nahi hua</string>
+    <string name="history_empty_subtitle">Jab aap Counter se token print karenge, wo yahan dikhai dega taaki aap kabhi bhi dobara print kar sakein.</string>
+    <string name="reprint_short">Reprint</string>
+    <string name="clear_history_button">Saaf karein</string>
+    <string name="history_count_badge">%1$d tokens</string>
+
+    <!-- Printer / Settings Screen -->
+    <string name="printer_screen_title">Printer Setup</string>
+    <string name="bt_status_ready">Bluetooth Taiyaar</string>
+    <string name="bt_status_off">Bluetooth Band Hai</string>
+    <string name="bt_status_no_permission">Permission Zaroori Hai</string>
+    <string name="bt_status_unavailable">Bluetooth Nahi Mila</string>
+    <string name="bt_turn_on_button">Bluetooth On Karein</string>
+    <string name="bt_grant_permission_button">Permission Allow Karein</string>
+    <string name="bt_open_settings_button">Bluetooth Settings</string>
+    <string name="bt_refresh_button">Refresh</string>
+    <string name="paired_printers_title">Paired Printers</string>
+    <string name="paired_printers_empty">Koi printer pair nahi hai. Pehle phone ki Bluetooth settings mein printer pair karein.</string>
+    <string name="test_print_button">Test Print Karein</string>
+    <string name="shop_settings_title">Dukaan aur Counter Settings</string>
+    <string name="save_shop_button">Save</string>
+    <string name="max_token_limit_label">Token Cycle Limit</string>
+    <string name="max_token_limit_desc">Limit poori hone ke baad token wapas 1 se shuru hoga</string>
+    <string name="selected_badge">Active</string>
+</resources>
